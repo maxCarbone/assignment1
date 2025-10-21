@@ -4,6 +4,7 @@ public class GameEngine {
     private int target;
     private int attempts;
     private boolean gameWon;
+    private boolean hintsEnabled;
     private boolean userQuit;
 
     public GameEngine(int min, int max) {
